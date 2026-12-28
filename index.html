@@ -1,0 +1,351 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <title>شركة البعد الثالث للمقاولات العامة | سوهاج</title>
+    <meta name="description"
+        content="شركة البعد الثالث للمقاولات العامة - أعمال خرسانة وحدادة وبناء وتشطيبات في جميع أنحاء محافظة سوهاج.">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link href="https://fonts.googleapis.com/css2?family=Cairo:wght@400;600;800;900&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+    <div class="loader" id="loader">
+        <div class="cube"><span></span><span></span><span></span><span></span><span></span><span></span></div>
+        <p>البعد الثالث</p>
+    </div>
+    <div class="progress" id="progress"></div>
+
+    <header id="header">
+        <a href="#home" class="logo"><span class="logo-cube"></span> البعد الثالث</a>
+        <nav id="nav">
+            <a href="#about">من نحن</a><a href="#services">خدماتنا</a><a href="#projects">أعمالنا</a><a
+                href="#why">لماذا نحن</a><a href="#process">خطوات العمل</a><a href="#faq">الأسئلة</a><a
+                href="#contact">تواصل معنا</a>
+        </nav>
+        <a class="btn btn-sm" href="tel:01119200533">📞 اتصل الآن</a>
+        <button class="burger" id="burger" aria-label="القائمة"><i></i><i></i><i></i></button>
+    </header>
+
+    <section class="hero" id="home">
+        <canvas id="bg"></canvas>
+        <div class="hero-content">
+            <span class="tag reveal">مقاولات عامة • محافظة سوهاج</span>
+            <h1 class="reveal">نبني <span class="typed" id="typed"></span><br>بأبعاد تدوم</h1>
+            <p class="reveal">خرسانة، حدادة، بناء وتشطيبات كاملة بإشراف هندسي ودقة في المواعيد، في كل مدن وقرى سوهاج.
+            </p>
+            <div class="cta reveal">
+                <a class="btn" href="https://wa.me/201119200533" target="_blank">💬 واتس آب</a>
+                <a class="btn btn-ghost" href="#projects">شاهد أعمالنا</a>
+            </div>
+        </div>
+        <div class="scroll-hint">↓</div>
+    </section>
+
+    <section class="stats">
+        <div class="stat reveal"><b data-count="100" data-plus="+">0</b><span>مشروع منفذ</span></div>
+        <div class="stat reveal"><b data-count="10" data-plus="+">0</b><span>سنوات خبرة</span></div>
+        <div class="stat reveal"><b data-count="100" data-plus="%">0</b><span>التزام بالمواعيد</span></div>
+        <div class="stat reveal"><b data-count="12" data-plus="">0</b><span>مركز بسوهاج نغطيها</span></div>
+    </section>
+
+    <section id="about" class="about">
+        <div class="about-text">
+            <h2 class="reveal">من نحن</h2>
+            <p class="reveal"><b>شركة البعد الثالث للمقاولات العامة</b> تقدم حلول بناء متكاملة من الأساسات حتى التسليم
+                النهائي. نعمل بخبرة عملية وفريق فني متمرس، ونلتزم بالجودة والمصداقية والمواعيد.</p>
+            <ul class="checks reveal">
+                <li>إشراف هندسي على كل مرحلة</li>
+                <li>خامات مطابقة للمواصفات</li>
+                <li>أسعار واضحة بدون مفاجآت</li>
+                <li>تسليم في الموعد المتفق عليه</li>
+            </ul>
+        </div>
+        <div class="about-visual reveal">
+            <div class="tilt-card" id="tilt">
+                <div class="tilt-in"><span>3D</span><small>الأبعاد كلها في حسابنا</small></div>
+            </div>
+        </div>
+    </section>
+
+    <section id="services">
+        <h2 class="sec-title reveal">خدماتنا</h2>
+        <div class="grid">
+            <article class="card reveal">
+                <div class="ico">🏗️</div>
+                <h3>أعمال الخرسانة</h3>
+                <p>أساسات، أعمدة، كمرات وأسقف خرسانية مسلحة بأعلى دقة.</p>
+            </article>
+            <article class="card reveal">
+                <div class="ico">⚙️</div>
+                <h3>أعمال الحدادة</h3>
+                <p>تسليح وتشكيل حديد، وحدادة إنشائية ومعمارية.</p>
+            </article>
+            <article class="card reveal">
+                <div class="ico">🧱</div>
+                <h3>البناء</h3>
+                <p>بناء فيلات وعمارات ومنازل سكنية بجودة عالية.</p>
+            </article>
+            <article class="card reveal">
+                <div class="ico">🎨</div>
+                <h3>التشطيبات</h3>
+                <p>محارة، بلاط، سيراميك، دهانات وتشطيب كامل تسليم مفتاح.</p>
+            </article>
+        </div>
+    </section>
+
+    <section id="projects" class="projects">
+        <h2 class="sec-title reveal">أعمالنا</h2>
+        <div class="filters reveal">
+            <button class="active" data-f="all">الكل</button><button data-f="concrete">خرسانة</button><button
+                data-f="iron">حدادة</button><button data-f="build">بناء</button><button data-f="finish">تشطيبات</button>
+        </div>
+        <div class="gallery" id="gallery">
+            <figure class="item reveal" data-c="concrete"><img src="imgs/1.jpeg" alt="أعمال خرسانة" loading="lazy">
+                <figcaption>أعمال خرسانة</figcaption>
+            </figure>
+            <figure class="item reveal" data-c="iron"><img src="imgs/2.jpeg" alt="أعمال حدادة" loading="lazy">
+                <figcaption>أعمال حدادة</figcaption>
+            </figure>
+            <figure class="item reveal" data-c="build"><img src="imgs/3.jpeg" alt="أعمال بناء" loading="lazy">
+                <figcaption>أعمال بناء</figcaption>
+            </figure>
+            <figure class="item reveal" data-c="finish"><img src="imgs/4.jpeg" alt="تشطيبات" loading="lazy">
+                <figcaption>تشطيبات</figcaption>
+            </figure>
+            <figure class="item reveal" data-c="concrete"><img src="imgs/5.jpeg" alt="مشروع" loading="lazy">
+                <figcaption>مشروع سكني</figcaption>
+            </figure>
+            <figure class="item reveal" data-c="build"><img src="imgs/6.jpeg" alt="مشروع" loading="lazy">
+                <figcaption>مشروع سكني</figcaption>
+            </figure>
+            <figure class="item reveal" data-c="build"><img src="imgs/7.jpeg" alt="مشروع" loading="lazy">
+                <figcaption>مشروع سكني</figcaption>
+            </figure>
+            <figure class="item reveal" data-c="build"><img src="imgs/8.jpeg" alt="مشروع" loading="lazy">
+                <figcaption>مشروع سكني</figcaption>
+            </figure>
+            <figure class="item reveal" data-c="build"><img src="imgs/9.jpeg" alt="مشروع" loading="lazy">
+                <figcaption>مشروع سكني</figcaption>
+            </figure>
+            <figure class="item reveal" data-c="build"><img src="imgs/10.jpeg" alt="مشروع" loading="lazy">
+                <figcaption>مشروع سكني</figcaption>
+            </figure>
+            <figure class="item reveal" data-c="build"><img src="imgs/11.jpeg" alt="مشروع" loading="lazy">
+                <figcaption>مشروع سكني</figcaption>
+            </figure>
+            <figure class="item reveal" data-c="build"><img src="imgs/12.jpeg" alt="مشروع" loading="lazy">
+                <figcaption>مشروع سكني</figcaption>
+            </figure>
+            <figure class="item reveal" data-c="build"><img src="imgs/13.jpeg" alt="مشروع" loading="lazy">
+                <figcaption>مشروع سكني</figcaption>
+            </figure>
+            <figure class="item reveal" data-c="build"><img src="imgs/14.jpeg" alt="مشروع" loading="lazy">
+                <figcaption>مشروع سكني</figcaption>
+            </figure>
+            <figure class="item reveal" data-c="build"><img src="imgs/15.jpeg" alt="مشروع" loading="lazy">
+                <figcaption>مشروع سكني</figcaption>
+            </figure>
+            <figure class="item reveal" data-c="build"><img src="imgs/16.jpeg" alt="مشروع" loading="lazy">
+                <figcaption>مشروع سكني</figcaption>
+            </figure>
+            <figure class="item reveal" data-c="build"><img src="imgs/17.jpeg" alt="مشروع" loading="lazy">
+                <figcaption>مشروع سكني</figcaption>
+            </figure>
+            <figure class="item reveal" data-c="build"><img src="imgs/18.jpeg" alt="مشروع" loading="lazy">
+                <figcaption>مشروع سكني</figcaption>
+            </figure>
+            <figure class="item reveal" data-c="build"><img src="imgs/19.jpeg" alt="مشروع" loading="lazy">
+                <figcaption>مشروع سكني</figcaption>
+            </figure>
+            <figure class="item reveal" data-c="build"><img src="imgs/20.jpeg" alt="مشروع" loading="lazy">
+                <figcaption>مشروع سكني</figcaption>
+            </figure>
+            <figure class="item reveal" data-c="build"><img src="imgs/21.jpeg" alt="مشروع" loading="lazy">
+                <figcaption>مشروع سكني</figcaption>
+            </figure>
+            <figure class="item reveal" data-c="build"><img src="imgs/22.jpeg" alt="مشروع" loading="lazy">
+                <figcaption>مشروع سكني</figcaption>
+            </figure>
+            <figure class="item reveal" data-c="build"><img src="imgs/23.jpeg" alt="مشروع" loading="lazy">
+                <figcaption>مشروع سكني</figcaption>
+            </figure>
+            <figure class="item reveal" data-c="build"><img src="imgs/24.jpeg" alt="مشروع" loading="lazy">
+                <figcaption>مشروع سكني</figcaption>
+            </figure>
+            <figure class="item reveal" data-c="build"><img src="imgs/25.jpeg" alt="مشروع" loading="lazy">
+                <figcaption>مشروع سكني</figcaption>
+            </figure>
+            <figure class="item reveal" data-c="build"><img src="imgs/26.jpeg" alt="مشروع" loading="lazy">
+                <figcaption>مشروع سكني</figcaption>
+            </figure>
+            <figure class="item reveal" data-c="build"><img src="imgs/27.jpeg" alt="مشروع" loading="lazy">
+                <figcaption>مشروع سكني</figcaption>
+            </figure>
+            <figure class="item reveal" data-c="build"><img src="imgs/28.jpeg" alt="مشروع" loading="lazy">
+                <figcaption>مشروع سكني</figcaption>
+            </figure>
+            <figure class="item reveal" data-c="build"><img src="imgs/29.jpeg" alt="مشروع" loading="lazy">
+                <figcaption>مشروع سكني</figcaption>
+            </figure>
+            <figure class="item reveal" data-c="build"><img src="imgs/30.jpeg" alt="مشروع" loading="lazy">
+                <figcaption>مشروع سكني</figcaption>
+            </figure>
+            <figure class="item reveal" data-c="build"><img src="imgs/31.jpeg" alt="مشروع" loading="lazy">
+                <figcaption>مشروع سكني</figcaption>
+            </figure>
+            <figure class="item reveal" data-c="build"><img src="imgs/.32jpeg" alt="مشروع" loading="lazy">
+                <figcaption>مشروع سكني</figcaption>
+            </figure>
+            <figure class="item reveal" data-c="build"><img src="imgs/33.jpeg" alt="مشروع" loading="lazy">
+                <figcaption>مشروع سكني</figcaption>
+            </figure>
+            <figure class="item reveal" data-c="build"><img src="imgs/34.jpeg" alt="مشروع" loading="lazy">
+                <figcaption>مشروع سكني</figcaption>
+            </figure>
+            <figure class="item reveal" data-c="build"><img src="imgs/35.jpeg" alt="مشروع" loading="lazy">
+                <figcaption>مشروع سكني</figcaption>
+            </figure>
+    </section>
+    <section id="process" class="process">
+        <h2 class="sec-title reveal">خطوات العمل</h2>
+        <div class="steps">
+            <div class="step reveal"><i>1</i>
+                <h4>معاينة</h4>
+                <p>نزور الموقع ونحدد المطلوب.</p>
+            </div>
+            <div class="step reveal"><i>2</i>
+                <h4>مقايسة وسعر</h4>
+                <p>عرض سعر مفصل وواضح.</p>
+            </div>
+            <div class="step reveal"><i>3</i>
+                <h4>تنفيذ</h4>
+                <p>عمل بإشراف هندسي ومتابعة.</p>
+            </div>
+            <div class="step reveal"><i>4</i>
+                <h4>تسليم</h4>
+                <p>تسليم نهائي في الموعد.</p>
+            </div>
+        </div>
+    </section>
+
+    <section class="areas">
+        <h2 class="sec-title reveal">مناطق عملنا</h2>
+        <p class="reveal">نغطي <b>محافظة سوهاج بالكامل</b>: سوهاج، أخميم، المراغة، جرجا، طهطا، طما، البلينا، دار السلام،
+            المنشأة، جهينة، ساقلتة، العسيرات.</p>
+    </section>
+
+    <section id="why" class="why">
+        <h2 class="sec-title reveal">لماذا البعد الثالث؟</h2>
+        <div class="why-grid">
+            <div class="why-item reveal"><b>01</b>
+                <h4>جودة التنفيذ</h4>
+                <p>خرسانة وحدادة وبناء بمواصفات هندسية سليمة.</p>
+            </div>
+            <div class="why-item reveal"><b>02</b>
+                <h4>الالتزام بالمواعيد</h4>
+                <p>جدول زمني واضح نلتزم به حتى التسليم.</p>
+            </div>
+            <div class="why-item reveal"><b>03</b>
+                <h4>مصداقية وشفافية</h4>
+                <p>أسعار ومقايسات واضحة بدون تكاليف مخفية.</p>
+            </div>
+            <div class="why-item reveal"><b>04</b>
+                <h4>تغطية كل سوهاج</h4>
+                <p>فرق عمل تصل لأي مركز أو قرية في المحافظة.</p>
+            </div>
+        </div>
+    </section>
+
+    <section class="band">
+        <div class="marquee">
+            <div class="track">
+                <span>خرسانة</span><span>حدادة</span><span>بناء</span><span>تشطيبات</span><span>فيلات</span><span>عمارات</span><span>ترميم</span><span>خرسانة</span><span>حدادة</span><span>بناء</span><span>تشطيبات</span><span>فيلات</span><span>عمارات</span><span>ترميم</span>
+            </div>
+        </div>
+    </section>
+
+    <section id="reviews" class="reviews">
+        <h2 class="sec-title reveal">آراء عملائنا</h2>
+        <div class="slider reveal" id="slider">
+            <div class="slide on">
+                <p>"التزام بالموعد وشغل نضيف في الخرسانة والتشطيب. أنصح بالتعامل معهم."</p>
+                <h5>— عميل من سوهاج</h5>
+            </div>
+            <div class="slide">
+                <p>"سعر واضح من الأول وماحصلش أي زيادات. الحدادة كانت متقنة جدًا."</p>
+                <h5>— عميل من أخميم</h5>
+            </div>
+            <div class="slide">
+                <p>"بنوا لي البيت من الأساسات للتسليم وكانوا متابعين كل خطوة."</p>
+                <h5>— عميل من جرجا</h5>
+            </div>
+            <div class="dots" id="dots"></div>
+        </div>
+    </section>
+
+    <section id="faq" class="faq">
+        <h2 class="sec-title reveal">أسئلة شائعة</h2>
+        <div class="acc">
+            <div class="qa reveal"><button>هل المعاينة مجانية؟<span>+</span></button>
+                <div class="ans">
+                    <p>نعم، تواصل معنا وسنحدد موعد زيارة للموقع لتقدير المطلوب.</p>
+                </div>
+            </div>
+            <div class="qa reveal"><button>هل تغطون كل مراكز سوهاج؟<span>+</span></button>
+                <div class="ans">
+                    <p>نعم، نعمل في محافظة سوهاج بالكامل مدنًا وقرى.</p>
+                </div>
+            </div>
+            <div class="qa reveal"><button>هل تنفذون التشطيب كاملًا؟<span>+</span></button>
+                <div class="ans">
+                    <p>نعم، من المحارة والبلاط والسيراميك حتى الدهانات والتسليم.</p>
+                </div>
+            </div>
+            <div class="qa reveal"><button>كيف يتم تحديد السعر؟<span>+</span></button>
+                <div class="ans">
+                    <p>نقدم مقايسة مفصلة بعد المعاينة وفق المساحة ونوع الأعمال والخامات.</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section class="final reveal">
+        <h2>عندك أرض أو مشروع؟</h2>
+        <p>ابدأ أول خطوة مع البعد الثالث اليوم.</p>
+        <a class="btn big" href="https://wa.me/201119200533" target="_blank">💬 كلمنا الآن</a>
+    </section>
+
+    <section id="contact" class="contact">
+        <h2 class="sec-title reveal">ابدأ مشروعك الآن</h2>
+        <p class="reveal">اتصل أو راسلنا على واتس آب واحصل على معاينة واستشارة.</p>
+        <div class="cta reveal">
+            <a class="btn big" href="tel:01119200533">📞 01119200533</a>
+            <a class="btn big wa"
+                href="https://wa.me/201119200533?text=%D8%A3%D8%B1%D9%8A%D8%AF%20%D8%A7%D8%B3%D8%AA%D9%81%D8%B3%D8%A7%D8%B1"
+                target="_blank">💬 واتس آب</a>
+        </div>
+        <form id="form" class="reveal">
+            <input name="name" placeholder="الاسم" required>
+            <input name="area" placeholder="المنطقة / المركز" required>
+            <textarea name="msg" rows="3" placeholder="اكتب تفاصيل مشروعك"></textarea>
+            <button class="btn" type="submit">إرسال عبر واتس آب</button>
+        </form>
+    </section>
+
+    <footer>© <span id="yr"></span> شركة البعد الثالث للمقاولات العامة - سوهاج
+        <p class="designer-credit">
+            تصميم وتنفيذ
+            <a href="https://www.facebook.com/share/199H6ZiBeM/" target="_blank" style="text-decoration: none;">
+                <span class="gmt-text" style="color: var(--acc2); font-weight: bold;">GMT Web</span>
+            </a>
+        </p>
+    </footer>
+    <a class="float-wa" href="https://wa.me/201119200533" target="_blank" aria-label="واتس آب">💬</a>
+    <script src="script.js"></script>
+</body>
+
+</html>
