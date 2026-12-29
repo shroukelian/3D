@@ -53,3 +53,5 @@ document.getElementById('form').onsubmit=e=>{e.preventDefault();const f=new Form
  function reset(){clearInterval(t);t=setInterval(()=>go((k+1)%s.length),4500)}go(0);reset()})();
 // faq
 document.querySelectorAll('.qa button').forEach(b=>b.onclick=()=>{const q=b.parentElement,a=q.querySelector('.ans'),o=q.classList.toggle('open');a.style.maxHeight=o?a.scrollHeight+'px':0});
+
+document.querySelectorAll('.ab-item').forEach(i=>i.onclick=()=>{lb.querySelector('img').src=i.querySelector('img').src;lb.classList.add('on')});
